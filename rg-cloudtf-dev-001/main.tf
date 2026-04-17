@@ -23,5 +23,3 @@ resource "azurerm_resource_group" "rg" {
     owner       = "cloud-team"
   }
 }
-
-git clone https://raviverma542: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@github.com/raviverma542/terraform-project.git
